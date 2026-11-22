@@ -1,0 +1,437 @@
+menge W m = 5 Lauf 0: 3 s
+menge W m = 5 Lauf 1: 5 s
+menge W m = 5 Lauf 2: 7 s
+menge W m = 5 Lauf 3: 9 s
+menge W m = 5 Lauf 4: 10 s
+menge W m = 5 Lauf 5: 10 s
+menge W m = 5 Lauf 6: 12 s
+menge W m = 5 Lauf 7: 14 s
+menge W m = 5 Lauf 8: 15 s
+menge W m = 5 Lauf 9: 16 s
+menge W m = 5 Lauf 10: 18 s
+menge W m = 5 Lauf 11: 19 s
+menge W m = 5 Lauf 12: 22 s
+menge W m = 5 Lauf 13: 23 s
+menge W m = 5 Lauf 14: 26 s
+menge W m = 5 Lauf 15: 27 s
+menge W m = 5 Lauf 16: 29 s
+menge W m = 5 Lauf 17: 31 s
+menge W m = 5 Lauf 18: 33 s
+menge W m = 5 Lauf 19: 34 s
+menge W m = 20 Lauf 0: 37 s
+menge W m = 20 Lauf 1: 40 s
+menge W m = 20 Lauf 2: 43 s
+menge W m = 20 Lauf 3: 45 s
+menge W m = 20 Lauf 4: 50 s
+menge W m = 20 Lauf 5: 53 s
+menge W m = 20 Lauf 6: 55 s
+menge W m = 20 Lauf 7: 58 s
+menge W m = 20 Lauf 8: 61 s
+menge W m = 20 Lauf 9: 65 s
+menge W m = 20 Lauf 10: 66 s
+menge W m = 20 Lauf 11: 68 s
+menge W m = 20 Lauf 12: 70 s
+menge W m = 20 Lauf 13: 74 s
+menge W m = 20 Lauf 14: 76 s
+menge W m = 20 Lauf 15: 79 s
+menge W m = 20 Lauf 16: 81 s
+menge W m = 20 Lauf 17: 84 s
+menge W m = 20 Lauf 18: 88 s
+menge W m = 20 Lauf 19: 91 s
+menge W m = 80 Lauf 0: 96 s
+menge W m = 80 Lauf 1: 100 s
+menge W m = 80 Lauf 2: 105 s
+menge W m = 80 Lauf 3: 108 s
+menge W m = 80 Lauf 4: 113 s
+menge W m = 80 Lauf 5: 117 s
+menge W m = 80 Lauf 6: 123 s
+menge W m = 80 Lauf 7: 128 s
+menge W m = 80 Lauf 8: 131 s
+menge W m = 80 Lauf 9: 135 s
+menge W m = 80 Lauf 10: 138 s
+menge W m = 80 Lauf 11: 143 s
+menge W m = 80 Lauf 12: 147 s
+menge W m = 80 Lauf 13: 150 s
+menge W m = 80 Lauf 14: 153 s
+menge W m = 80 Lauf 15: 157 s
+menge W m = 80 Lauf 16: 161 s
+menge W m = 80 Lauf 17: 164 s
+menge W m = 80 Lauf 18: 168 s
+menge W m = 80 Lauf 19: 173 s
+geschrieben: menge_W
+menge E m = 5 Lauf 0: 4 s
+menge E m = 5 Lauf 1: 7 s
+menge E m = 5 Lauf 2: 10 s
+menge E m = 5 Lauf 3: 12 s
+menge E m = 5 Lauf 4: 15 s
+menge E m = 5 Lauf 5: 18 s
+menge E m = 5 Lauf 6: 21 s
+menge E m = 5 Lauf 7: 25 s
+menge E m = 5 Lauf 8: 27 s
+menge E m = 5 Lauf 9: 29 s
+menge E m = 5 Lauf 10: 32 s
+menge E m = 5 Lauf 11: 34 s
+menge E m = 5 Lauf 12: 36 s
+menge E m = 5 Lauf 13: 38 s
+menge E m = 5 Lauf 14: 41 s
+menge E m = 5 Lauf 15: 44 s
+menge E m = 5 Lauf 16: 47 s
+menge E m = 5 Lauf 17: 50 s
+menge E m = 5 Lauf 18: 52 s
+menge E m = 5 Lauf 19: 55 s
+menge E m = 20 Lauf 0: 57 s
+menge E m = 20 Lauf 1: 59 s
+menge E m = 20 Lauf 2: 62 s
+menge E m = 20 Lauf 3: 65 s
+menge E m = 20 Lauf 4: 67 s
+menge E m = 20 Lauf 5: 70 s
+menge E m = 20 Lauf 6: 74 s
+menge E m = 20 Lauf 7: 78 s
+menge E m = 20 Lauf 8: 80 s
+menge E m = 20 Lauf 9: 83 s
+menge E m = 20 Lauf 10: 86 s
+menge E m = 20 Lauf 11: 89 s
+menge E m = 20 Lauf 12: 92 s
+menge E m = 20 Lauf 13: 95 s
+menge E m = 20 Lauf 14: 98 s
+menge E m = 20 Lauf 15: 102 s
+menge E m = 20 Lauf 16: 106 s
+menge E m = 20 Lauf 17: 108 s
+menge E m = 20 Lauf 18: 111 s
+menge E m = 20 Lauf 19: 114 s
+menge E m = 80 Lauf 0: 117 s
+menge E m = 80 Lauf 1: 122 s
+menge E m = 80 Lauf 2: 125 s
+menge E m = 80 Lauf 3: 128 s
+menge E m = 80 Lauf 4: 132 s
+menge E m = 80 Lauf 5: 135 s
+menge E m = 80 Lauf 6: 136 s
+menge E m = 80 Lauf 7: 139 s
+menge E m = 80 Lauf 8: 141 s
+menge E m = 80 Lauf 9: 145 s
+menge E m = 80 Lauf 10: 148 s
+menge E m = 80 Lauf 11: 150 s
+menge E m = 80 Lauf 12: 153 s
+menge E m = 80 Lauf 13: 156 s
+menge E m = 80 Lauf 14: 160 s
+menge E m = 80 Lauf 15: 163 s
+menge E m = 80 Lauf 16: 167 s
+menge E m = 80 Lauf 17: 168 s
+menge E m = 80 Lauf 18: 171 s
+menge E m = 80 Lauf 19: 174 s
+geschrieben: menge_E
+menge M m = 5 Lauf 0: 2 s
+menge M m = 5 Lauf 1: 4 s
+menge M m = 5 Lauf 2: 6 s
+menge M m = 5 Lauf 3: 9 s
+menge M m = 5 Lauf 4: 12 s
+menge M m = 5 Lauf 5: 14 s
+menge M m = 5 Lauf 6: 16 s
+menge M m = 5 Lauf 7: 19 s
+menge M m = 5 Lauf 8: 23 s
+menge M m = 5 Lauf 9: 25 s
+menge M m = 5 Lauf 10: 27 s
+menge M m = 5 Lauf 11: 29 s
+menge M m = 5 Lauf 12: 31 s
+menge M m = 5 Lauf 13: 33 s
+menge M m = 5 Lauf 14: 35 s
+menge M m = 5 Lauf 15: 37 s
+menge M m = 5 Lauf 16: 39 s
+menge M m = 5 Lauf 17: 40 s
+menge M m = 5 Lauf 18: 42 s
+menge M m = 5 Lauf 19: 45 s
+menge M m = 20 Lauf 0: 47 s
+menge M m = 20 Lauf 1: 51 s
+menge M m = 20 Lauf 2: 53 s
+menge M m = 20 Lauf 3: 55 s
+menge M m = 20 Lauf 4: 58 s
+menge M m = 20 Lauf 5: 60 s
+menge M m = 20 Lauf 6: 64 s
+menge M m = 20 Lauf 7: 66 s
+menge M m = 20 Lauf 8: 69 s
+menge M m = 20 Lauf 9: 71 s
+menge M m = 20 Lauf 10: 74 s
+menge M m = 20 Lauf 11: 76 s
+menge M m = 20 Lauf 12: 79 s
+menge M m = 20 Lauf 13: 81 s
+menge M m = 20 Lauf 14: 83 s
+menge M m = 20 Lauf 15: 85 s
+menge M m = 20 Lauf 16: 89 s
+menge M m = 20 Lauf 17: 91 s
+menge M m = 20 Lauf 18: 94 s
+menge M m = 20 Lauf 19: 96 s
+menge M m = 80 Lauf 0: 98 s
+menge M m = 80 Lauf 1: 101 s
+menge M m = 80 Lauf 2: 103 s
+menge M m = 80 Lauf 3: 107 s
+menge M m = 80 Lauf 4: 110 s
+menge M m = 80 Lauf 5: 113 s
+menge M m = 80 Lauf 6: 116 s
+menge M m = 80 Lauf 7: 118 s
+menge M m = 80 Lauf 8: 121 s
+menge M m = 80 Lauf 9: 123 s
+menge M m = 80 Lauf 10: 125 s
+menge M m = 80 Lauf 11: 128 s
+menge M m = 80 Lauf 12: 131 s
+menge M m = 80 Lauf 13: 133 s
+menge M m = 80 Lauf 14: 135 s
+menge M m = 80 Lauf 15: 138 s
+menge M m = 80 Lauf 16: 141 s
+menge M m = 80 Lauf 17: 144 s
+menge M m = 80 Lauf 18: 146 s
+menge M m = 80 Lauf 19: 149 s
+geschrieben: menge_M
+menge S m = 5 Lauf 0: 1 s
+menge S m = 5 Lauf 1: 3 s
+menge S m = 5 Lauf 2: 5 s
+menge S m = 5 Lauf 3: 7 s
+menge S m = 5 Lauf 4: 9 s
+menge S m = 5 Lauf 5: 11 s
+menge S m = 5 Lauf 6: 12 s
+menge S m = 5 Lauf 7: 14 s
+menge S m = 5 Lauf 8: 16 s
+menge S m = 5 Lauf 9: 18 s
+menge S m = 5 Lauf 10: 20 s
+menge S m = 5 Lauf 11: 22 s
+menge S m = 5 Lauf 12: 24 s
+menge S m = 5 Lauf 13: 26 s
+menge S m = 5 Lauf 14: 28 s
+menge S m = 5 Lauf 15: 29 s
+menge S m = 5 Lauf 16: 32 s
+menge S m = 5 Lauf 17: 35 s
+menge S m = 5 Lauf 18: 38 s
+menge S m = 5 Lauf 19: 40 s
+menge S m = 20 Lauf 0: 43 s
+menge S m = 20 Lauf 1: 46 s
+menge S m = 20 Lauf 2: 49 s
+menge S m = 20 Lauf 3: 52 s
+menge S m = 20 Lauf 4: 56 s
+menge S m = 20 Lauf 5: 57 s
+menge S m = 20 Lauf 6: 60 s
+menge S m = 20 Lauf 7: 63 s
+menge S m = 20 Lauf 8: 66 s
+menge S m = 20 Lauf 9: 68 s
+menge S m = 20 Lauf 10: 70 s
+menge S m = 20 Lauf 11: 73 s
+menge S m = 20 Lauf 12: 75 s
+menge S m = 20 Lauf 13: 78 s
+menge S m = 20 Lauf 14: 80 s
+menge S m = 20 Lauf 15: 83 s
+menge S m = 20 Lauf 16: 85 s
+menge S m = 20 Lauf 17: 87 s
+menge S m = 20 Lauf 18: 89 s
+menge S m = 20 Lauf 19: 91 s
+menge S m = 80 Lauf 0: 93 s
+menge S m = 80 Lauf 1: 96 s
+menge S m = 80 Lauf 2: 98 s
+menge S m = 80 Lauf 3: 100 s
+menge S m = 80 Lauf 4: 103 s
+menge S m = 80 Lauf 5: 106 s
+menge S m = 80 Lauf 6: 108 s
+menge S m = 80 Lauf 7: 111 s
+menge S m = 80 Lauf 8: 114 s
+menge S m = 80 Lauf 9: 118 s
+menge S m = 80 Lauf 10: 120 s
+menge S m = 80 Lauf 11: 123 s
+menge S m = 80 Lauf 12: 126 s
+menge S m = 80 Lauf 13: 129 s
+menge S m = 80 Lauf 14: 132 s
+menge S m = 80 Lauf 15: 134 s
+menge S m = 80 Lauf 16: 137 s
+menge S m = 80 Lauf 17: 140 s
+menge S m = 80 Lauf 18: 143 s
+menge S m = 80 Lauf 19: 145 s
+geschrieben: menge_S
+geschrieben: fest
+wechsel klein E Lauf 0: 0 s
+wechsel klein E Lauf 1: 0 s
+wechsel klein E Lauf 2: 0 s
+wechsel klein E Lauf 3: 1 s
+wechsel klein E Lauf 4: 1 s
+wechsel klein E Lauf 5: 1 s
+wechsel klein E Lauf 6: 1 s
+wechsel klein E Lauf 7: 1 s
+wechsel klein E Lauf 8: 1 s
+wechsel klein E Lauf 9: 2 s
+wechsel klein E Lauf 10: 2 s
+wechsel klein E Lauf 11: 2 s
+wechsel klein E Lauf 12: 2 s
+wechsel klein E Lauf 13: 2 s
+wechsel klein E Lauf 14: 3 s
+wechsel klein E Lauf 15: 3 s
+wechsel klein E Lauf 16: 3 s
+wechsel klein E Lauf 17: 3 s
+wechsel klein E Lauf 18: 3 s
+wechsel klein E Lauf 19: 3 s
+wechsel klein M Lauf 0: 4 s
+wechsel klein M Lauf 1: 4 s
+wechsel klein M Lauf 2: 4 s
+wechsel klein M Lauf 3: 4 s
+wechsel klein M Lauf 4: 4 s
+wechsel klein M Lauf 5: 4 s
+wechsel klein M Lauf 6: 5 s
+wechsel klein M Lauf 7: 5 s
+wechsel klein M Lauf 8: 5 s
+wechsel klein M Lauf 9: 5 s
+wechsel klein M Lauf 10: 5 s
+wechsel klein M Lauf 11: 5 s
+wechsel klein M Lauf 12: 6 s
+wechsel klein M Lauf 13: 6 s
+wechsel klein M Lauf 14: 6 s
+wechsel klein M Lauf 15: 6 s
+wechsel klein M Lauf 16: 6 s
+wechsel klein M Lauf 17: 6 s
+wechsel klein M Lauf 18: 7 s
+wechsel klein M Lauf 19: 7 s
+wechsel klein W Lauf 0: 7 s
+wechsel klein W Lauf 1: 7 s
+wechsel klein W Lauf 2: 8 s
+wechsel klein W Lauf 3: 8 s
+wechsel klein W Lauf 4: 8 s
+wechsel klein W Lauf 5: 8 s
+wechsel klein W Lauf 6: 8 s
+wechsel klein W Lauf 7: 9 s
+wechsel klein W Lauf 8: 9 s
+wechsel klein W Lauf 9: 9 s
+wechsel klein W Lauf 10: 9 s
+wechsel klein W Lauf 11: 9 s
+wechsel klein W Lauf 12: 10 s
+wechsel klein W Lauf 13: 10 s
+wechsel klein W Lauf 14: 10 s
+wechsel klein W Lauf 15: 10 s
+wechsel klein W Lauf 16: 10 s
+wechsel klein W Lauf 17: 11 s
+wechsel klein W Lauf 18: 11 s
+wechsel klein W Lauf 19: 11 s
+wechsel klein S Lauf 0: 11 s
+wechsel klein S Lauf 1: 11 s
+wechsel klein S Lauf 2: 12 s
+wechsel klein S Lauf 3: 12 s
+wechsel klein S Lauf 4: 12 s
+wechsel klein S Lauf 5: 12 s
+wechsel klein S Lauf 6: 12 s
+wechsel klein S Lauf 7: 13 s
+wechsel klein S Lauf 8: 13 s
+wechsel klein S Lauf 9: 13 s
+wechsel klein S Lauf 10: 13 s
+wechsel klein S Lauf 11: 13 s
+wechsel klein S Lauf 12: 13 s
+wechsel klein S Lauf 13: 14 s
+wechsel klein S Lauf 14: 14 s
+wechsel klein S Lauf 15: 14 s
+wechsel klein S Lauf 16: 14 s
+wechsel klein S Lauf 17: 14 s
+wechsel klein S Lauf 18: 15 s
+wechsel klein S Lauf 19: 15 s
+geschrieben: wechsel_klein
+wechsel gross E Lauf 0: 0 s
+wechsel gross E Lauf 1: 0 s
+wechsel gross E Lauf 2: 1 s
+wechsel gross E Lauf 3: 1 s
+wechsel gross E Lauf 4: 1 s
+wechsel gross E Lauf 5: 1 s
+wechsel gross E Lauf 6: 1 s
+wechsel gross E Lauf 7: 1 s
+wechsel gross E Lauf 8: 2 s
+wechsel gross E Lauf 9: 2 s
+wechsel gross E Lauf 10: 2 s
+wechsel gross E Lauf 11: 2 s
+wechsel gross E Lauf 12: 2 s
+wechsel gross E Lauf 13: 3 s
+wechsel gross E Lauf 14: 3 s
+wechsel gross E Lauf 15: 3 s
+wechsel gross E Lauf 16: 4 s
+wechsel gross E Lauf 17: 4 s
+wechsel gross E Lauf 18: 4 s
+wechsel gross E Lauf 19: 4 s
+wechsel gross M Lauf 0: 5 s
+wechsel gross M Lauf 1: 5 s
+wechsel gross M Lauf 2: 5 s
+wechsel gross M Lauf 3: 5 s
+wechsel gross M Lauf 4: 6 s
+wechsel gross M Lauf 5: 6 s
+wechsel gross M Lauf 6: 6 s
+wechsel gross M Lauf 7: 6 s
+wechsel gross M Lauf 8: 6 s
+wechsel gross M Lauf 9: 7 s
+wechsel gross M Lauf 10: 7 s
+wechsel gross M Lauf 11: 7 s
+wechsel gross M Lauf 12: 7 s
+wechsel gross M Lauf 13: 8 s
+wechsel gross M Lauf 14: 8 s
+wechsel gross M Lauf 15: 8 s
+wechsel gross M Lauf 16: 9 s
+wechsel gross M Lauf 17: 9 s
+wechsel gross M Lauf 18: 9 s
+wechsel gross M Lauf 19: 9 s
+wechsel gross W Lauf 0: 10 s
+wechsel gross W Lauf 1: 10 s
+wechsel gross W Lauf 2: 10 s
+wechsel gross W Lauf 3: 10 s
+wechsel gross W Lauf 4: 10 s
+wechsel gross W Lauf 5: 11 s
+wechsel gross W Lauf 6: 11 s
+wechsel gross W Lauf 7: 11 s
+wechsel gross W Lauf 8: 11 s
+wechsel gross W Lauf 9: 11 s
+wechsel gross W Lauf 10: 11 s
+wechsel gross W Lauf 11: 12 s
+wechsel gross W Lauf 12: 12 s
+wechsel gross W Lauf 13: 12 s
+wechsel gross W Lauf 14: 12 s
+wechsel gross W Lauf 15: 12 s
+wechsel gross W Lauf 16: 12 s
+wechsel gross W Lauf 17: 13 s
+wechsel gross W Lauf 18: 13 s
+wechsel gross W Lauf 19: 13 s
+wechsel gross S Lauf 0: 13 s
+wechsel gross S Lauf 1: 14 s
+wechsel gross S Lauf 2: 14 s
+wechsel gross S Lauf 3: 14 s
+wechsel gross S Lauf 4: 14 s
+wechsel gross S Lauf 5: 14 s
+wechsel gross S Lauf 6: 14 s
+wechsel gross S Lauf 7: 15 s
+wechsel gross S Lauf 8: 15 s
+wechsel gross S Lauf 9: 15 s
+wechsel gross S Lauf 10: 15 s
+wechsel gross S Lauf 11: 16 s
+wechsel gross S Lauf 12: 16 s
+wechsel gross S Lauf 13: 16 s
+wechsel gross S Lauf 14: 16 s
+wechsel gross S Lauf 15: 17 s
+wechsel gross S Lauf 16: 17 s
+wechsel gross S Lauf 17: 17 s
+wechsel gross S Lauf 18: 17 s
+wechsel gross S Lauf 19: 17 s
+geschrieben: wechsel_gross
+packen gl_20_70 Z-W: 10 s
+packen gl_20_70 11-W: 12 s
+packen gl_20_70 Z-T: 15 s
+packen gl_20_70 11-T: 17 s
+packen gl_20_70 GP-T: 20 s
+packen gl_20_70 Z-S: 22 s
+packen gl_20_70 EA-S: 24 s
+packen gl_20_70 PR: 26 s
+packen gl_20_70 PR2: 28 s
+geschrieben: packen_gl_20_70
+packen clu3 Z-W: 3 s
+packen clu3 11-W: 6 s
+packen clu3 Z-T: 9 s
+packen clu3 11-T: 11 s
+packen clu3 GP-T: 13 s
+packen clu3 Z-S: 15 s
+packen clu3 EA-S: 17 s
+packen clu3 PR: 19 s
+packen clu3 PR2: 21 s
+geschrieben: packen_clu3
+packen stark Z-W: 3 s
+packen stark 11-W: 6 s
+packen stark Z-T: 9 s
+packen stark 11-T: 12 s
+packen stark GP-T: 14 s
+packen stark Z-S: 17 s
+packen stark EA-S: 20 s
+packen stark PR: 21 s
+packen stark PR2: 24 s
+geschrieben: packen_stark

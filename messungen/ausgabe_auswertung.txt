@@ -1,0 +1,170 @@
+Schema: in Ordnung
+
+== Familienwechsel (36 Zellen je Regime), eigene Zelle (4), n-Wechsel eigene Familie (8), Kippen: besser/gleich/schlechter
+klein 1000 Familienwechsel (0, 0, 36) eigene Zelle (0, 0, 4) n-Wechsel (0, 0, 8) Kippen 0 []
+   je Trainingsfamilie: {'E': (0, 0, 9), 'M': (0, 0, 9), 'W': (0, 0, 9), 'S': (0, 0, 9)}  nur Trainings-n: (0, 0, 12)
+klein 4000 Familienwechsel (0, 1, 35) eigene Zelle (0, 1, 3) n-Wechsel (0, 4, 4) Kippen 3 [('E', 'M'), ('E', 'W'), ('E', 'S')]
+   je Trainingsfamilie: {'E': (0, 0, 9), 'M': (0, 0, 9), 'W': (0, 0, 9), 'S': (0, 1, 8)}  nur Trainings-n: (0, 0, 12)
+klein 16000 Familienwechsel (0, 6, 30) eigene Zelle (0, 1, 3) n-Wechsel (0, 5, 3) Kippen 3 [('E', 'M'), ('E', 'W'), ('E', 'S')]
+   je Trainingsfamilie: {'E': (0, 0, 9), 'M': (0, 3, 6), 'W': (0, 0, 9), 'S': (0, 3, 6)}  nur Trainings-n: (0, 2, 10)
+gross 1000 Familienwechsel (0, 2, 34) eigene Zelle (0, 2, 2) n-Wechsel (0, 4, 4) Kippen 5 [('E', 'W'), ('E', 'S'), ('M', 'E'), ('M', 'W'), ('M', 'S')]
+   je Trainingsfamilie: {'E': (0, 2, 7), 'M': (0, 0, 9), 'W': (0, 0, 9), 'S': (0, 0, 9)}  nur Trainings-n: (0, 1, 11)
+gross 4000 Familienwechsel (0, 9, 27) eigene Zelle (1, 2, 1) n-Wechsel (1, 5, 2) Kippen 6 [('E', 'W'), ('E', 'S'), ('M', 'W'), ('S', 'E'), ('S', 'M'), ('S', 'W')]
+   je Trainingsfamilie: {'E': (0, 3, 6), 'M': (0, 5, 4), 'W': (0, 0, 9), 'S': (0, 1, 8)}  nur Trainings-n: (0, 3, 9)
+gross 16000 Familienwechsel (0, 12, 24) eigene Zelle (2, 2, 0) n-Wechsel (3, 4, 1) Kippen 7 [('E', 'W'), ('E', 'S'), ('M', 'W'), ('W', 'E'), ('W', 'M'), ('W', 'S'), ('S', 'E')]
+   je Trainingsfamilie: {'E': (0, 2, 7), 'M': (0, 4, 5), 'W': (0, 0, 9), 'S': (0, 6, 3)}  nur Trainings-n: (0, 5, 7)
+
+== Median-Reue in % (erzeugte Regel / ATC(k)), Trainings-n, B = 16000; Zeile Training, Spalte Test; Urteil
+klein E E: 1.21/1.23 gl  M: 11.87/7.28 sc  W: 59.01/17.45 sc  S: 15.46/7.16 sc
+klein M E: 2.96/1.23 sc  M: 9.47/7.28 sc  W: 25.45/17.45 gl  S: 11.04/7.16 sc
+klein W E: 15.63/2.21 sc  M: 31.40/13.04 sc  W: 29.65/18.87 sc  S: 23.86/7.30 sc
+klein S E: 4.20/2.21 sc  M: 13.56/13.04 sc  W: 21.54/18.87 gl  S: 8.75/7.30 sc
+gross E E: 0.79/1.90 be  M: 17.10/17.94 gl  W: 308.82/79.36 sc  S: 65.07/25.18 sc
+gross M E: 2.53/1.90 gl  M: 9.43/17.94 be  W: 140.58/79.36 sc  S: 32.12/25.18 gl
+gross W E: 10.61/3.03 sc  M: 38.19/28.44 sc  W: 33.41/34.21 gl  S: 27.95/16.99 sc
+gross S E: 4.48/3.03 sc  M: 26.24/28.44 gl  W: 37.97/33.47 gl  S: 14.98/16.71 gl
+
+== Summe der Referenz je Zelle, Anteil Referenz 0
+E|8 758922 0.0
+E|10 1060693 0.0
+E|12 1383244 0.0
+M|8 178892 0.0
+M|10 221062 0.0
+M|12 303877 0.0
+W|8 41834 0.015
+W|10 48326 0.005
+W|12 40110 0.015
+S|8 183354 0.005
+S|10 247228 0.005
+S|12 283402 0.0
+E|30 3072478 0.0
+E|40 5073556 0.0
+E|60 10964632 0.0
+M|30 427706 0.0
+M|40 632052 0.0
+M|60 1383622 0.0
+W|30 22646 0.0125
+W|40 28922 0.0125
+W|60 37231 0.0375
+S|30 386676 0.0
+S|40 385922 0.0
+S|60 723462 0.0
+
+== ATC: bestes k im Nachhinein je Zelle (k, Reue %), häufigstes gelerntes k je Regime
+E {8: (1.0, '0.91'), 10: (1.0, '1.23'), 12: (1.0, '1.39'), 30: (2.0, '1.34'), 40: (2.0, '1.90'), 60: (3.0, '1.71')} gelernt: {'klein': 1.0, 'gross': 2.0} Median gelernt: {'klein': 1.0, 'gross': 2.0}
+M {8: (1.0, '7.40'), 10: (1.0, '7.28'), 12: (1.0, '8.74'), 30: (2.0, '15.26'), 40: (2.0, '17.94'), 60: (3.0, '16.78')} gelernt: {'klein': 1.0, 'gross': 2.0} Median gelernt: {'klein': 1.0, 'gross': 2.0}
+W {8: (0.75, '18.30'), 10: (1.0, '17.45'), 12: (0.75, '20.51'), 30: (0.75, '40.48'), 40: (1.0, '32.72'), 60: (1.0, '35.95')} gelernt: {'klein': 0.75, 'gross': 1.0} Median gelernt: {'klein': 0.75, 'gross': 1.0}
+S {8: (0.75, '4.53'), 10: (1.0, '7.16'), 12: (1.0, '6.26'), 30: (1.0, '9.65'), 40: (1.0, '16.43'), 60: (1.5, '17.18')} gelernt: {'klein': 0.75, 'gross': 1.0} Median gelernt: {'klein': 0.75, 'gross': 1.0}
+ATC M n=40: k=1 28.44 k=2 17.94
+
+== n-Sprung: Regeln und k aus Regime X auf den n des anderen Regimes: eigene Familie (12) / fremde (36)
+klein -> anderes 1000 (0, 6, 6) (0, 5, 31)
+klein -> anderes 4000 (0, 8, 4) (0, 8, 28)
+klein -> anderes 16000 (0, 8, 4) (0, 10, 26)
+gross -> anderes 1000 (0, 6, 6) (0, 6, 30)
+gross -> anderes 4000 (0, 6, 6) (1, 13, 22)
+gross -> anderes 16000 (0, 12, 0) (0, 16, 20)
+klein E {30: ('1.71', '3.24', 'gleich', 0.75, 0.33), 40: ('1.90', '3.03', 'gleich', 0.75, 0.5459), 60: ('2.27', '5.44', 'gleich', 0.8, 0.0826)}
+klein M {30: ('19.64', '23.68', 'gleich', 0.6, 0.2611), 40: ('25.27', '28.44', 'gleich', 0.55, 0.7841), 60: ('29.46', '32.02', 'gleich', 0.55, 0.8408)}
+klein W {30: ('68.99', '40.48', 'schlechter', 0.2, 0.0001), 40: ('66.51', '34.21', 'schlechter', 0.1, 0.0), 60: ('74.02', '38.01', 'schlechter', 0.0, 0.0)}
+klein S {30: ('13.09', '11.24', 'schlechter', 0.2, 0.0049), 40: ('19.35', '20.34', 'gleich', 0.45, 0.2162), 60: ('20.47', '21.73', 'gleich', 0.5, 0.33)}
+gross E {8: ('1.13', '1.53', 'gleich', 0.7, 0.5958), 10: ('1.33', '1.74', 'gleich', 0.65, 0.3683), 12: ('1.66', '2.01', 'gleich', 0.75, 0.2455)}
+gross M {8: ('10.04', '16.69', 'gleich', 0.75, 0.1536), 10: ('11.51', '16.40', 'gleich', 0.75, 0.1327), 12: ('11.32', '16.91', 'gleich', 0.8, 0.0759)}
+gross W {8: ('26.19', '18.54', 'gleich', 0.25, 0.0532), 10: ('22.34', '18.87', 'gleich', 0.45, 0.3884), 12: ('29.82', '22.94', 'gleich', 0.4, 0.3683)}
+gross S {8: ('8.02', '5.45', 'gleich', 0.45, 0.8408), 10: ('8.79', '7.23', 'gleich', 0.5, 0.8408), 12: ('8.93', '7.28', 'gleich', 0.4, 0.7285)}
+
+== Trainingsmenge (klein, B = 4000): Median Overfitting, Median Q(Test), Median Q(Training)
+E {5: (0.015, 1.011, 1.0), 20: (0.004, 1.005, 1.001), 80: (0.002, 1.001, 0.999)}
+M {5: (0.109, 1.122, 0.986), 20: (0.039, 1.029, 0.989), 80: (0.019, 1.027, 0.998)}
+W {5: (0.369, 1.346, 0.994), 20: (0.17, 1.215, 0.983), 80: (0.048, 1.041, 0.998)}
+S {5: (0.077, 1.058, 1.0), 20: (0.034, 1.015, 0.995), 80: (-0.001, 1.007, 1.003)}
+
+== Gemischtes Training: Zählung je Regime und Budget; Zellen beim Trainings-n (mix / eigen / fremd / ATC mix, Urteil)
+klein 1000 {'zellen': 12, 'schuetzt': 9, 'kostet': 12, 'd1': (0, 0, 12)}
+klein 4000 {'zellen': 12, 'schuetzt': 10, 'kostet': 8, 'd1': (0, 0, 12)}
+klein 16000 {'zellen': 12, 'schuetzt': 9, 'kostet': 10, 'd1': (0, 5, 7)}
+   klein E 8 1.77 0.86 3.20 0.91 gleich {'M': '2.47', 'W': '15.17', 'S': '3.20'}
+   klein E 10 2.28 1.21 4.20 1.23 gleich {'M': '2.96', 'W': '15.63', 'S': '4.20'}
+   klein E 12 2.39 1.23 4.67 1.39 gleich {'M': '3.24', 'W': '18.97', 'S': '4.67'}
+   klein M 8 9.13 7.98 10.14 7.40 gleich {'E': '10.14', 'W': '27.53', 'S': '9.66'}
+   klein M 10 12.50 9.47 13.56 7.28 schlechter {'E': '11.87', 'W': '31.40', 'S': '13.56'}
+   klein M 12 11.19 9.75 12.61 8.74 gleich {'E': '11.33', 'W': '27.53', 'S': '12.61'}
+   klein W 8 31.25 35.74 24.78 18.54 schlechter {'E': '55.51', 'M': '24.78', 'S': '24.08'}
+   klein W 10 35.43 29.65 25.45 17.45 schlechter {'E': '59.01', 'M': '25.45', 'S': '21.54'}
+   klein W 12 49.19 34.96 39.45 22.94 schlechter {'E': '101.47', 'M': '39.45', 'S': '26.54'}
+   klein S 8 9.32 7.05 15.73 5.45 schlechter {'E': '15.73', 'M': '9.15', 'W': '23.87'}
+   klein S 10 10.92 8.75 15.46 7.16 schlechter {'E': '15.46', 'M': '11.04', 'W': '23.86'}
+   klein S 12 11.66 8.79 17.48 6.26 schlechter {'E': '17.48', 'M': '11.97', 'W': '24.14'}
+   gelerntes k der Mischung: [0.75, 0.75, 0.75, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.5, 1.5]
+gross 1000 {'zellen': 12, 'schuetzt': 9, 'kostet': 9, 'd1': (0, 2, 10)}
+gross 4000 {'zellen': 12, 'schuetzt': 10, 'kostet': 12, 'd1': (0, 6, 6)}
+gross 16000 {'zellen': 12, 'schuetzt': 11, 'kostet': 11, 'd1': (2, 5, 5)}
+   gross E 30 1.70 0.90 5.01 1.47 gleich {'M': '2.58', 'W': '9.79', 'S': '5.01'}
+   gross E 40 1.86 0.79 4.48 1.99 gleich {'M': '2.53', 'W': '10.61', 'S': '4.48'}
+   gross E 60 2.45 1.01 7.03 2.66 gleich {'M': '2.92', 'W': '12.93', 'S': '7.03'}
+   gross M 30 10.46 9.32 21.80 16.11 gleich {'E': '21.80', 'W': '34.47', 'S': '20.49'}
+   gross M 40 12.32 9.43 26.24 19.97 besser {'E': '17.10', 'W': '38.19', 'S': '26.24'}
+   gross M 60 15.78 11.10 31.85 24.09 besser {'E': '10.36', 'W': '41.99', 'S': '31.85'}
+   gross W 30 121.99 38.53 142.30 68.69 schlechter {'E': '290.54', 'M': '142.30', 'S': '40.89'}
+   gross W 40 97.57 33.41 140.58 64.28 schlechter {'E': '308.82', 'M': '140.58', 'S': '37.97'}
+   gross W 60 95.44 45.56 152.94 63.47 schlechter {'E': '346.79', 'M': '152.94', 'S': '44.40'}
+   gross S 30 19.34 9.67 19.64 15.14 gleich {'E': '40.43', 'M': '19.64', 'W': '17.51'}
+   gross S 40 28.51 14.98 32.12 21.09 schlechter {'E': '65.07', 'M': '32.12', 'W': '27.95'}
+   gross S 60 24.15 16.01 29.39 19.39 schlechter {'E': '57.27', 'M': '27.14', 'W': '29.39'}
+   gelerntes k der Mischung: [1.0, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+
+== Packen: Zählungen besser/gleich/schlechter
+Baum+Schablone (5) {'eigen': (0, 13, 2), 'fremd': (0, 17, 13), 'n30': (0, 9, 6), 'n120': (0, 15, 0), 'fremd_n': (0, 24, 36)} {'fremd': (0.0, 1.227, 0), 'n30': (0.004, 0.387, 0), 'n120': (-0.113, 0.089, 2)}
+   Median der Fremd-Mediane je Trainingsfamilie: {'gl_20_70': 0.32, 'clu3': 1.089, 'stark': 0.15}
+Gewichtsvektor (2) {'eigen': (0, 2, 4), 'fremd': (0, 2, 10), 'n30': (0, 2, 4), 'n120': (0, 4, 2), 'fremd_n': (0, 5, 19)} {'fremd': (0.064, 1.797, 0), 'n30': (0.111, 0.484, 0), 'n120': (0.024, 0.31, 0)}
+   Median der Fremd-Mediane je Trainingsfamilie: {'gl_20_70': 1.051, 'clu3': 0.639, 'stark': 0.256}
+alle 7 Suchverfahren {'eigen': (0, 15, 6), 'fremd': (0, 19, 23), 'n30': (0, 11, 10), 'n120': (0, 19, 2), 'fremd_n': (0, 29, 55)} {'fremd': (0.0, 1.797, 0), 'n30': (0.004, 0.484, 0), 'n120': (-0.113, 0.31, 2)}
+   Median der Fremd-Mediane je Trainingsfamilie: {'gl_20_70': 0.385, 'clu3': 1.002, 'stark': 0.166}
+PR {'eigen': (0, 3, 0), 'fremd': (0, 6, 0), 'n30': (0, 3, 0), 'n120': (0, 3, 0), 'fremd_n': (0, 12, 0)} {'fremd': (0.0, 0.0, 0), 'n30': (0.0, 0.0, 0), 'n120': (0.0, 0.0, 0)}
+   Median der Fremd-Mediane je Trainingsfamilie: {'gl_20_70': 0.0, 'clu3': 0.0, 'stark': 0.0}
+PR2 {'eigen': (0, 3, 0), 'fremd': (0, 6, 0), 'n30': (0, 3, 0), 'n120': (0, 3, 0), 'fremd_n': (0, 12, 0)} {'fremd': (0.0, 0.328, 0), 'n30': (0.0, 0.093, 0), 'n120': (0.0, 0.0, 0)}
+   Median der Fremd-Mediane je Trainingsfamilie: {'gl_20_70': 0.041, 'clu3': 0.315, 'stark': 0.015}
+   GP-T gl_20_70 {'gl_20_70|30': (0.12, 'gl'), 'gl_20_70|60': (0.12, 'gl'), 'gl_20_70|120': (0.03, 'gl'), 'clu3|30': (0.88, 'gl'), 'clu3|60': (0.32, 'gl'), 'clu3|120': (0.09, 'gl'), 'stark|30': (0.47, 'sc'), 'stark|60': (0.35, 'sc'), 'stark|120': (0.16, 'gl')} Training -0.35
+   GP-T clu3 {'gl_20_70|30': (1.1, 'sc'), 'gl_20_70|60': (1.14, 'sc'), 'gl_20_70|120': (1.27, 'sc'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.07, 'gl'), 'stark|30': (0.9, 'sc'), 'stark|60': (1.09, 'sc'), 'stark|120': (0.99, 'sc')} Training -0.23
+   GP-T stark {'gl_20_70|30': (0.02, 'gl'), 'gl_20_70|60': (0.15, 'gl'), 'gl_20_70|120': (0.01, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.28, 'gl'), 'stark|60': (0.09, 'gl'), 'stark|120': (0.02, 'gl')} Training -0.24
+   EA-S gl_20_70 {'gl_20_70|30': (0.26, 'sc'), 'gl_20_70|60': (0.06, 'gl'), 'gl_20_70|120': (-0.11, 'gl'), 'clu3|30': (0.41, 'sc'), 'clu3|60': (0.17, 'gl'), 'clu3|120': (0.1, 'gl'), 'stark|30': (0.43, 'sc'), 'stark|60': (0.32, 'sc'), 'stark|120': (0.01, 'gl')} Training -0.72
+   EA-S clu3 {'gl_20_70|30': (1.01, 'sc'), 'gl_20_70|60': (0.8, 'sc'), 'gl_20_70|120': (0.57, 'sc'), 'clu3|30': (0.07, 'gl'), 'clu3|60': (0.03, 'gl'), 'clu3|120': (0.07, 'gl'), 'stark|30': (0.74, 'sc'), 'stark|60': (0.84, 'sc'), 'stark|120': (0.65, 'sc')} Training -0.24
+   EA-S stark {'gl_20_70|30': (0.21, 'sc'), 'gl_20_70|60': (0.09, 'gl'), 'gl_20_70|120': (0.06, 'gl'), 'clu3|30': (1.04, 'sc'), 'clu3|60': (0.4, 'gl'), 'clu3|120': (0.32, 'sc'), 'stark|30': (0.26, 'sc'), 'stark|60': (0.24, 'sc'), 'stark|120': (0.06, 'gl')} Training -0.57
+   PR2 gl_20_70 {'gl_20_70|30': (0.0, 'gl'), 'gl_20_70|60': (0.0, 'gl'), 'gl_20_70|120': (0.0, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.0, 'gl'), 'stark|60': (0.08, 'gl'), 'stark|120': (0.0, 'gl')} Training -0.2
+   PR2 clu3 {'gl_20_70|30': (0.4, 'gl'), 'gl_20_70|60': (0.3, 'gl'), 'gl_20_70|120': (0.05, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.19, 'gl'), 'stark|60': (0.33, 'gl'), 'stark|120': (0.0, 'gl')} Training -0.21
+   PR2 stark {'gl_20_70|30': (0.09, 'gl'), 'gl_20_70|60': (0.03, 'gl'), 'gl_20_70|120': (0.02, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.09, 'gl'), 'stark|60': (0.09, 'gl'), 'stark|120': (0.0, 'gl')} Training -0.2
+   Z-T gl_20_70 {'gl_20_70|30': (0.06, 'gl'), 'gl_20_70|60': (0.12, 'gl'), 'gl_20_70|120': (0.0, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.21, 'sc'), 'stark|60': (0.13, 'gl'), 'stark|120': (0.04, 'gl')} Training -0.2
+   Z-T clu3 {'gl_20_70|30': (1.04, 'sc'), 'gl_20_70|60': (0.91, 'sc'), 'gl_20_70|120': (0.64, 'sc'), 'clu3|30': (0.16, 'gl'), 'clu3|60': (0.07, 'gl'), 'clu3|120': (0.08, 'gl'), 'stark|30': (0.9, 'sc'), 'stark|60': (1.09, 'sc'), 'stark|120': (0.88, 'sc')} Training -0.24
+   Z-T stark {'gl_20_70|30': (0.04, 'gl'), 'gl_20_70|60': (0.15, 'gl'), 'gl_20_70|120': (0.12, 'gl'), 'clu3|30': (0.05, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.08, 'gl'), 'stark|30': (0.14, 'gl'), 'stark|60': (0.13, 'gl'), 'stark|120': (0.03, 'gl')} Training -0.19
+   11-T gl_20_70 {'gl_20_70|30': (0.29, 'sc'), 'gl_20_70|60': (0.24, 'sc'), 'gl_20_70|120': (0.06, 'gl'), 'clu3|30': (1.17, 'sc'), 'clu3|60': (0.46, 'gl'), 'clu3|120': (0.33, 'sc'), 'stark|30': (0.87, 'sc'), 'stark|60': (0.42, 'sc'), 'stark|120': (0.13, 'gl')} Training -0.53
+   11-T clu3 {'gl_20_70|30': (1.1, 'sc'), 'gl_20_70|60': (1.14, 'sc'), 'gl_20_70|120': (1.27, 'sc'), 'clu3|30': (0.02, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.09, 'gl'), 'stark|30': (0.9, 'sc'), 'stark|60': (1.09, 'sc'), 'stark|120': (0.99, 'sc')} Training -0.24
+   11-T stark {'gl_20_70|30': (0.14, 'gl'), 'gl_20_70|60': (0.18, 'gl'), 'gl_20_70|120': (0.07, 'gl'), 'clu3|30': (0.6, 'sc'), 'clu3|60': (0.35, 'gl'), 'clu3|120': (0.32, 'sc'), 'stark|30': (0.39, 'sc'), 'stark|60': (0.15, 'gl'), 'stark|120': (0.0, 'gl')} Training -0.41
+   Z-S gl_20_70 {'gl_20_70|30': (0.23, 'sc'), 'gl_20_70|60': (0.13, 'gl'), 'gl_20_70|120': (-0.07, 'gl'), 'clu3|30': (0.93, 'sc'), 'clu3|60': (0.48, 'gl'), 'clu3|120': (0.23, 'sc'), 'stark|30': (0.5, 'sc'), 'stark|60': (0.18, 'gl'), 'stark|120': (0.05, 'gl')} Training -0.46
+   Z-S clu3 {'gl_20_70|30': (1.25, 'sc'), 'gl_20_70|60': (1.23, 'sc'), 'gl_20_70|120': (1.05, 'sc'), 'clu3|30': (0.02, 'gl'), 'clu3|60': (0.03, 'gl'), 'clu3|120': (0.03, 'gl'), 'stark|30': (0.97, 'sc'), 'stark|60': (1.21, 'sc'), 'stark|120': (1.03, 'sc')} Training -0.23
+   Z-S stark {'gl_20_70|30': (0.28, 'sc'), 'gl_20_70|60': (0.13, 'gl'), 'gl_20_70|120': (0.05, 'gl'), 'clu3|30': (0.7, 'gl'), 'clu3|60': (0.37, 'gl'), 'clu3|120': (0.18, 'gl'), 'stark|30': (0.21, 'sc'), 'stark|60': (0.18, 'gl'), 'stark|120': (0.06, 'gl')} Training -0.23
+   Z-W gl_20_70 {'gl_20_70|30': (0.39, 'sc'), 'gl_20_70|60': (0.34, 'sc'), 'gl_20_70|120': (0.14, 'gl'), 'clu3|30': (1.56, 'sc'), 'clu3|60': (1.37, 'sc'), 'clu3|120': (0.74, 'sc'), 'stark|30': (0.7, 'sc'), 'stark|60': (0.68, 'sc'), 'stark|120': (0.37, 'sc')} Training -0.4
+   Z-W clu3 {'gl_20_70|30': (0.49, 'sc'), 'gl_20_70|60': (0.58, 'sc'), 'gl_20_70|120': (0.61, 'sc'), 'clu3|30': (0.11, 'gl'), 'clu3|60': (0.08, 'gl'), 'clu3|120': (0.02, 'gl'), 'stark|30': (0.38, 'sc'), 'stark|60': (0.65, 'sc'), 'stark|120': (0.58, 'sc')} Training -0.24
+   Z-W stark {'gl_20_70|30': (0.27, 'sc'), 'gl_20_70|60': (0.38, 'sc'), 'gl_20_70|120': (0.15, 'gl'), 'clu3|30': (0.25, 'sc'), 'clu3|60': (0.2, 'gl'), 'clu3|120': (0.2, 'gl'), 'stark|30': (0.35, 'sc'), 'stark|60': (0.47, 'sc'), 'stark|120': (0.31, 'sc')} Training -0.21
+   11-W gl_20_70 {'gl_20_70|30': (0.38, 'sc'), 'gl_20_70|60': (0.29, 'sc'), 'gl_20_70|120': (0.1, 'gl'), 'clu3|30': (2.77, 'sc'), 'clu3|60': (1.8, 'sc'), 'clu3|120': (0.73, 'sc'), 'stark|30': (1.33, 'sc'), 'stark|60': (0.73, 'sc'), 'stark|120': (0.28, 'sc')} Training -0.65
+   11-W clu3 {'gl_20_70|30': (0.44, 'sc'), 'gl_20_70|60': (0.68, 'sc'), 'gl_20_70|120': (0.51, 'sc'), 'clu3|30': (0.19, 'gl'), 'clu3|60': (0.07, 'gl'), 'clu3|120': (0.05, 'gl'), 'stark|30': (0.43, 'sc'), 'stark|60': (0.63, 'sc'), 'stark|120': (0.54, 'sc')} Training -0.34
+   11-W stark {'gl_20_70|30': (0.24, 'sc'), 'gl_20_70|60': (0.31, 'sc'), 'gl_20_70|120': (0.16, 'gl'), 'clu3|30': (0.19, 'gl'), 'clu3|60': (0.06, 'gl'), 'clu3|120': (0.13, 'gl'), 'stark|30': (0.48, 'sc'), 'stark|60': (0.34, 'sc'), 'stark|120': (0.21, 'sc')} Training -0.43
+   PR gl_20_70 {'gl_20_70|30': (0.0, 'gl'), 'gl_20_70|60': (0.0, 'gl'), 'gl_20_70|120': (0.0, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.0, 'gl'), 'stark|60': (0.0, 'gl'), 'stark|120': (0.0, 'gl')} Training 0.0
+   PR clu3 {'gl_20_70|30': (0.0, 'gl'), 'gl_20_70|60': (0.0, 'gl'), 'gl_20_70|120': (0.0, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.0, 'gl'), 'stark|60': (0.0, 'gl'), 'stark|120': (0.0, 'gl')} Training 0.0
+   PR stark {'gl_20_70|30': (0.0, 'gl'), 'gl_20_70|60': (0.0, 'gl'), 'gl_20_70|120': (0.0, 'gl'), 'clu3|30': (0.0, 'gl'), 'clu3|60': (0.0, 'gl'), 'clu3|120': (0.0, 'gl'), 'stark|30': (0.0, 'gl'), 'stark|60': (0.0, 'gl'), 'stark|120': (0.0, 'gl')} Training 0.0
+Scan FF = BF: {'gl_20_70': {'test_gleich': 129, 'test_n': 200, 'train_gleich': 261, 'train_n': 400}, 'clu3': {'test_gleich': 192, 'test_n': 200, 'train_gleich': 386, 'train_n': 400}, 'stark': {'test_gleich': 143, 'test_n': 200, 'train_gleich': 281, 'train_n': 400}}
+First Fit gegen Best Fit je Testmenge: {'gl_20_70|30': 1.096, 'gl_20_70|60': 1.136, 'gl_20_70|120': 1.275, 'clu3|30': 0.004, 'clu3|60': -0.004, 'clu3|120': 0.089, 'stark|30': 0.898, 'stark|60': 1.089, 'stark|120': 0.986}
+Best Fit, Überschuss in %: {'gl_20_70|30': 11.16, 'gl_20_70|60': 9.82, 'gl_20_70|120': 8.22, 'clu3|30': 11.22, 'clu3|60': 10.11, 'clu3|120': 9.2, 'stark|30': 8.59, 'stark|60': 7.02, 'stark|120': 5.88}
+Läufe mit demselben Delta wie First Fit auf beiden Fremdfamilien (n = 60):
+   gl_20_70 {'GP-T': 0, 'EA-S': 0, 'PR2': 0, 'Z-T': 0, '11-T': 0, 'Z-S': 0, 'Z-W': 0, '11-W': 0, 'PR': 0}
+   clu3 {'GP-T': 9, 'EA-S': 0, 'PR2': 0, 'Z-T': 2, '11-T': 7, 'Z-S': 0, 'Z-W': 0, '11-W': 0, 'PR': 0}
+   stark {'GP-T': 0, 'EA-S': 0, 'PR2': 0, 'Z-T': 0, '11-T': 0, 'Z-S': 0, 'Z-W': 0, '11-W': 0, 'PR': 0}
+
+== Einzelwerte für die README
+klein E M 11.87 7.28 {'urteil': 'schlechter', 'share_neg': 0.05, 'share_pos': 0.95, 'median': 0.043548865000000006, 'p': 3.814697265625e-06, 'n': 20}
+klein E W 59.01 17.45 {'urteil': 'schlechter', 'share_neg': 0.0, 'share_pos': 1.0, 'median': 0.41360758, 'p': 1.9073486328125e-06, 'n': 20}
+klein W E 15.63 2.21 {'urteil': 'schlechter', 'share_neg': 0.0, 'share_pos': 1.0, 'median': 0.13566083499999998, 'p': 1.9073486328125e-06, 'n': 20}
+gross E W 308.82 79.36 {'urteil': 'schlechter', 'share_neg': 0.05, 'share_pos': 0.95, 'median': 2.20719521, 'p': 1.33514404296875e-05, 'n': 20}
+gross E M 17.10 17.94 {'urteil': 'gleich', 'share_neg': 0.65, 'share_pos': 0.35, 'median': -0.009500800000000004, 'p': 0.8123550415039062, 'n': 20}
+zusammen schlechter bei 1000 70 besser 0
+zusammen schlechter bei 4000 62 besser 0
+zusammen schlechter bei 16000 54 besser 0

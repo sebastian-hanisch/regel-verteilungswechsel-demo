@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "quelle": "rvw_precomputed.json (regel-verteilungswechsel-demo), Zufall SplitMix64",
+  "laeufe_je_zelle": 20,
+  "einplanung": {
+   "auswertungen_suche": [
+    1000,
+    4000,
+    16000
+   ],
+   "auswertungen_atc": 11,
+   "regel": "D1: Anteil >= 0,75, Median 0,01, Wilcoxon p < 0,01",
+   "regime": {
+    "klein": "Training n = 10, Test n = 8, 10, 12, je 200 Instanzen, Referenz exakt",
+    "gross": "Training n = 40, Test n = 30, 40, 60, je 80 Instanzen, Referenz beste bekannte Folge"
+   },
+   "trainingsmenge": "klein, 4 000 Auswertungen",
+   "mix": "je 5 Trainingsinstanzen aus E, M, W, S"
+  },
+  "packen": {
+   "auswertungen_suche": 1000,
+   "auswertungen_gitter": {
+    "PR": 21,
+    "PR2": 64
+   },
+   "regel": "Median 0,2 Punkte und 15 von 20 Läufen",
+   "training": "20 Folgen mit 60 Gegenständen",
+   "arten": {
+    "eigen": "eigene Familie, n = 60",
+    "fremd": "andere Familie, n = 60",
+    "n30": "eigene Familie, n = 30",
+    "n120": "eigene Familie, n = 120"
+   }
+  },
+  "hinweis": "Die beiden Entscheidungsregeln nie in einer Zählung mischen."
+ },
+ "einplanung": {
+  "familienwechsel": {
+   "klein": {
+    "1000": [
+     0,
+     0,
+     36
+    ],
+    "4000": [
+     0,
+     1,
+     35
+    ],
+    "16000": [
+     0,
+     6,
+     30
+    ]
+   },
+   "gross": {
+    "1000": [
+     0,
+     2,
+     34
+    ],
+    "4000": [
+     0,
+     9,
+     27
+    ],
+    "16000": [
+     0,
+     12,
+     24
+    ]
+   }
+  },
+  "eigene_zelle": {
+   "klein": {
+    "1000": [
+     0,
+     0,
+     4
+    ],
+    "4000": [
+     0,
+     1,
+     3
+    ],
+    "16000": [
+     0,
+     1,
+     3
+    ]
+   },
+   "gross": {
+    "1000": [
+     0,
+     2,
+     2
+    ],
+    "4000": [
+     1,
+     2,
+     1
+    ],
+    "16000": [
+     2,
+     2,
+     0
+    ]
+   }
+  },
+  "n_wechsel_eigene_familie": {
+   "klein": {
+    "1000": [
+     0,
+     0,
+     8
+    ],
+    "4000": [
+     0,
+     4,
+     4
+    ],
+    "16000": [
+     0,
+     5,
+     3
+    ]
+   },
+   "gross": {
+    "1000": [
+     0,
+     4,
+     4
+    ],
+    "4000": [
+     1,
+     5,
+     2
+    ],
+    "16000": [
+     3,
+     4,
+     1
+    ]
+   }
+  },
+  "kippen": {
+   "klein": {
+    "1000": [],
+    "4000": [
+     "E>M",
+     "E>W",
+     "E>S"
+    ],
+    "16000": [
+     "E>M",
+     "E>W",
+     "E>S"
+    ]
+   },
+   "gross": {
+    "1000": [
+     "E>W",
+     "E>S",
+     "M>E",
+     "M>W",
+     "M>S"
+    ],
+    "4000": [
+     "E>W",
+     "E>S",
+     "M>W",
+     "S>E",
+     "S>M",
+     "S>W"
+    ],
+    "16000": [
+     "E>W",
+     "E>S",
+     "M>W",
+     "W>E",
+     "W>M",
+     "W>S",
+     "S>E"
+    ]
+   }
+  },
+  "n_sprung_eigene_familie": {
+   "klein": {
+    "1000": [
+     0,
+     6,
+     6
+    ],
+    "4000": [
+     0,
+     8,
+     4
+    ],
+    "16000": [
+     0,
+     8,
+     4
+    ]
+   },
+   "gross": {
+    "1000": [
+     0,
+     6,
+     6
+    ],
+    "4000": [
+     0,
+     6,
+     6
+    ],
+    "16000": [
+     0,
+     12,
+     0
+    ]
+   }
+  },
+  "n_sprung_fremde_familie": {
+   "klein": {
+    "1000": [
+     0,
+     5,
+     31
+    ],
+    "4000": [
+     0,
+     8,
+     28
+    ],
+    "16000": [
+     0,
+     10,
+     26
+    ]
+   },
+   "gross": {
+    "1000": [
+     0,
+     6,
+     30
+    ],
+    "4000": [
+     1,
+     13,
+     22
+    ],
+    "16000": [
+     0,
+     16,
+     20
+    ]
+   }
+  },
+  "median_reue_trainings_n": {
+   "klein": {
+    "1000": {
+     "E>E": [
+      0.035838,
+      0.012327,
+      "schlechter"
+     ],
+     "E>M": [
+      0.366442,
+      0.072794,
+      "schlechter"
+     ],
+     "E>W": [
+      1.231345,
+      0.174461,
+      "schlechter"
+     ],
+     "E>S": [
+      0.434429,
+      0.07163,
+      "schlechter"
+     ],
+     "M>E": [
+      0.110145,
+      0.012327,
+      "schlechter"
+     ],
+     "M>M": [
+      0.233043,
+      0.072794,
+      "schlechter"
+     ],
+     "M>W": [
+      0.547676,
+      0.174461,
+      "schlechter"
+     ],
+     "M>S": [
+      0.280092,
+      0.07163,
+      "schlechter"
+     ],
+     "W>E": [
+      0.3242,
+      0.022134,
+      "schlechter"
+     ],
+     "W>M": [
+      0.704434,
+      0.130353,
+      "schlechter"
+     ],
+     "W>W": [
+      0.546166,
+      0.188656,
+      "schlechter"
+     ],
+     "W>S": [
+      0.50648,
+      0.072973,
+      "schlechter"
+     ],
+     "S>E": [
+      0.088853,
+      0.022134,
+      "schlechter"
+     ],
+     "S>M": [
+      0.315075,
+      0.130353,
+      "schlechter"
+     ],
+     "S>W": [
+      0.545452,
+      0.188656,
+      "schlechter"
+     ],
+     "S>S": [
+      0.196288,
+      0.072973,
+      "schlechter"
+     ]
+    },
+    "4000": {
+     "E>E": [
+      0.017719,
+      0.012327,
+      "gleich"
+     ],
+     "E>M": [
+      0.218606,
+      0.072794,
+      "schlechter"
+     ],
+     "E>W": [
+      0.688501,
+      0.174461,
+      "schlechter"
+     ],
+     "E>S": [
+      0.244695,
+      0.07163,
+      "schlechter"
+     ],
+     "M>E": [
+      0.047366,
+      0.012327,
+      "schlechter"
+     ],
+     "M>M": [
+      0.112704,
+      0.072794,
+      "schlechter"
+     ],
+     "M>W": [
+      0.349636,
+      0.174461,
+      "schlechter"
+     ],
+     "M>S": [
+      0.149504,
+      0.07163,
+      "schlechter"
+     ],
+     "W>E": [
+      0.28678,
+      0.022134,
+      "schlechter"
+     ],
+     "W>M": [
+      0.530706,
+      0.130353,
+      "schlechter"
+     ],
+     "W>W": [
+      0.444543,
+      0.188656,
+      "schlechter"
+     ],
+     "W>S": [
+      0.437309,
+      0.072973,
+      "schlechter"
+     ],
+     "S>E": [
+      0.047586,
+      0.022134,
+      "schlechter"
+     ],
+     "S>M": [
+      0.142793,
+      0.130353,
+      "schlechter"
+     ],
+     "S>W": [
+      0.254946,
+      0.188656,
+      "schlechter"
+     ],
+     "S>S": [
+      0.089375,
+      0.072973,
+      "schlechter"
+     ]
+    },
+    "16000": {
+     "E>E": [
+      0.01207,
+      0.012327,
+      "gleich"
+     ],
+     "E>M": [
+      0.118736,
+      0.072794,
+      "schlechter"
+     ],
+     "E>W": [
+      0.590107,
+      0.174461,
+      "schlechter"
+     ],
+     "E>S": [
+      0.15457,
+      0.07163,
+      "schlechter"
+     ],
+     "M>E": [
+      0.029553,
+      0.012327,
+      "schlechter"
+     ],
+     "M>M": [
+      0.094663,
+      0.072794,
+      "schlechter"
+     ],
+     "M>W": [
+      0.25448,
+      0.174461,
+      "gleich"
+     ],
+     "M>S": [
+      0.110374,
+      0.07163,
+      "schlechter"
+     ],
+     "W>E": [
+      0.156322,
+      0.022134,
+      "schlechter"
+     ],
+     "W>M": [
+      0.314023,
+      0.130353,
+      "schlechter"
+     ],
+     "W>W": [
+      0.296548,
+      0.188656,
+      "schlechter"
+     ],
+     "W>S": [
+      0.238573,
+      0.072973,
+      "schlechter"
+     ],
+     "S>E": [
+      0.042001,
+      0.022134,
+      "schlechter"
+     ],
+     "S>M": [
+      0.135614,
+      0.130353,
+      "schlechter"
+     ],
+     "S>W": [
+      0.215381,
+      0.188656,
+      "gleich"
+     ],
+     "S>S": [
+      0.087458,
+      0.072973,
+      "schlechter"
+     ]
+    }
+   },
+   "gross": {
+    "1000": {
+     "E>E": [
+      0.023377,
+      0.019043,
+      "gleich"
+     ],
+     "E>M": [
+      0.384318,
+      0.179384,
+      "gleich"
+     ],
+     "E>W": [
+      3.519604,
+      0.793617,
+      "schlechter"
+     ],
+     "E>S": [
+      1.009155,
+      0.251828,
+      "schlechter"
+     ],
+     "M>E": [
+      0.054713,
+      0.019043,
+      "schlechter"
+     ],
+     "M>M": [
+      0.133675,
+      0.179384,
+      "gleich"
+     ],
+     "M>W": [
+      1.394215,
+      0.793617,
+      "schlechter"
+     ],
+     "M>S": [
+      0.439795,
+      0.251828,
+      "schlechter"
+     ],
+     "W>E": [
+      0.456303,
+      0.030251,
+      "schlechter"
+     ],
+     "W>M": [
+      1.056999,
+      0.284415,
+      "schlechter"
+     ],
+     "W>W": [
+      1.09842,
+      0.342127,
+      "schlechter"
+     ],
+     "W>S": [
+      1.06563,
+      0.169926,
+      "schlechter"
+     ],
+     "S>E": [
+      0.231075,
+      0.030251,
+      "schlechter"
+     ],
+     "S>M": [
+      0.740144,
+      0.284415,
+      "schlechter"
+     ],
+     "S>W": [
+      0.852673,
+      0.334659,
+      "schlechter"
+     ],
+     "S>S": [
+      0.594351,
+      0.167115,
+      "schlechter"
+     ]
+    },
+    "4000": {
+     "E>E": [
+      0.009437,
+      0.019043,
+      "gleich"
+     ],
+     "E>M": [
+      0.163724,
+      0.179384,
+      "gleich"
+     ],
+     "E>W": [
+      2.768723,
+      0.793617,
+      "schlechter"
+     ],
+     "E>S": [
+      0.626018,
+      0.251828,
+      "schlechter"
+     ],
+     "M>E": [
+      0.022909,
+      0.019043,
+      "gleich"
+     ],
+     "M>M": [
+      0.102063,
+      0.179384,
+      "besser"
+     ],
+     "M>W": [
+      1.2899,
+      0.793617,
+      "schlechter"
+     ],
+     "M>S": [
+      0.317019,
+      0.251828,
+      "gleich"
+     ],
+     "W>E": [
+      0.292353,
+      0.030251,
+      "schlechter"
+     ],
+     "W>M": [
+      0.658722,
+      0.284415,
+      "schlechter"
+     ],
+     "W>W": [
+      0.55845,
+      0.342127,
+      "schlechter"
+     ],
+     "W>S": [
+      0.751539,
+      0.169926,
+      "schlechter"
+     ],
+     "S>E": [
+      0.076059,
+      0.030251,
+      "schlechter"
+     ],
+     "S>M": [
+      0.336327,
+      0.284415,
+      "schlechter"
+     ],
+     "S>W": [
+      0.694005,
+      0.334659,
+      "schlechter"
+     ],
+     "S>S": [
+      0.297551,
+      0.167115,
+      "gleich"
+     ]
+    },
+    "16000": {
+     "E>E": [
+      0.00794,
+      0.019043,
+      "besser"
+     ],
+     "E>M": [
+      0.17101,
+      0.179384,
+      "gleich"
+     ],
+     "E>W": [
+      3.088151,
+      0.793617,
+      "schlechter"
+     ],
+     "E>S": [
+      0.650657,
+      0.251828,
+      "schlechter"
+     ],
+     "M>E": [
+      0.025337,
+      0.019043,
+      "gleich"
+     ],
+     "M>M": [
+      0.094325,
+      0.179384,
+      "besser"
+     ],
+     "M>W": [
+      1.405798,
+      0.793617,
+      "schlechter"
+     ],
+     "M>S": [
+      0.321235,
+      0.251828,
+      "gleich"
+     ],
+     "W>E": [
+      0.106079,
+      0.030251,
+      "schlechter"
+     ],
+     "W>M": [
+      0.38192,
+      0.284415,
+      "schlechter"
+     ],
+     "W>W": [
+      0.334123,
+      0.342127,
+      "gleich"
+     ],
+     "W>S": [
+      0.279522,
+      0.169926,
+      "schlechter"
+     ],
+     "S>E": [
+      0.044844,
+      0.030251,
+      "schlechter"
+     ],
+     "S>M": [
+      0.262403,
+      0.284415,
+      "gleich"
+     ],
+     "S>W": [
+      0.379728,
+      0.334659,
+      "gleich"
+     ],
+     "S>S": [
+      0.149793,
+      0.167115,
+      "gleich"
+     ]
+    }
+   }
+  }
+ },
+ "trainingsmenge": {
+  "E": {
+   "5": {
+    "overfitting": 0.0148,
+    "q_test": 1.010643,
+    "q_training": 1.0
+   },
+   "20": {
+    "overfitting": 0.004229,
+    "q_test": 1.005327,
+    "q_training": 1.000967
+   },
+   "80": {
+    "overfitting": 0.001744,
+    "q_test": 1.000533,
+    "q_training": 0.999091
+   }
+  },
+  "M": {
+   "5": {
+    "overfitting": 0.109343,
+    "q_test": 1.122302,
+    "q_training": 0.985768
+   },
+   "20": {
+    "overfitting": 0.038588,
+    "q_test": 1.029118,
+    "q_training": 0.988824
+   },
+   "80": {
+    "overfitting": 0.018736,
+    "q_test": 1.027288,
+    "q_training": 0.998303
+   }
+  },
+  "W": {
+   "5": {
+    "overfitting": 0.36927,
+    "q_test": 1.345661,
+    "q_training": 0.993788
+   },
+   "20": {
+    "overfitting": 0.169609,
+    "q_test": 1.215274,
+    "q_training": 0.982762
+   },
+   "80": {
+    "overfitting": 0.047669,
+    "q_test": 1.040569,
+    "q_training": 0.997809
+   }
+  },
+  "S": {
+   "5": {
+    "overfitting": 0.076953,
+    "q_test": 1.05823,
+    "q_training": 0.999798
+   },
+   "20": {
+    "overfitting": 0.033636,
+    "q_test": 1.015286,
+    "q_training": 0.995423
+   },
+   "80": {
+    "overfitting": -0.00052,
+    "q_test": 1.007304,
+    "q_training": 1.002578
+   }
+  }
+ },
+ "mix": {
+  "klein": {
+   "1000": {
+    "zellen": 12,
+    "schuetzt": 9,
+    "kostet": 12,
+    "d1_gegen_atc": [
+     0,
+     0,
+     12
+    ]
+   },
+   "4000": {
+    "zellen": 12,
+    "schuetzt": 10,
+    "kostet": 8,
+    "d1_gegen_atc": [
+     0,
+     0,
+     12
+    ]
+   },
+   "16000": {
+    "zellen": 12,
+    "schuetzt": 9,
+    "kostet": 10,
+    "d1_gegen_atc": [
+     0,
+     5,
+     7
+    ]
+   }
+  },
+  "gross": {
+   "1000": {
+    "zellen": 12,
+    "schuetzt": 9,
+    "kostet": 9,
+    "d1_gegen_atc": [
+     0,
+     2,
+     10
+    ]
+   },
+   "4000": {
+    "zellen": 12,
+    "schuetzt": 10,
+    "kostet": 12,
+    "d1_gegen_atc": [
+     0,
+     6,
+     6
+    ]
+   },
+   "16000": {
+    "zellen": 12,
+    "schuetzt": 11,
+    "kostet": 11,
+    "d1_gegen_atc": [
+     2,
+     5,
+     5
+    ]
+   }
+  }
+ },
+ "packen": {
+  "baum_und_schablone": {
+   "verfahren": [
+    "Z-T",
+    "11-T",
+    "GP-T",
+    "Z-S",
+    "EA-S"
+   ],
+   "zaehlung": {
+    "eigen": [
+     0,
+     13,
+     2
+    ],
+    "fremd": [
+     0,
+     17,
+     13
+    ],
+    "n30": [
+     0,
+     9,
+     6
+    ],
+    "n120": [
+     0,
+     15,
+     0
+    ]
+   },
+   "median_delta_min_max": {
+    "eigen": [
+     0.0,
+     0.2431
+    ],
+    "fremd": [
+     0.0,
+     1.22685
+    ],
+    "n30": [
+     0.003788,
+     0.386772
+    ],
+    "n120": [
+     -0.113079,
+     0.08935
+    ]
+   },
+   "fremd_median_je_trainingsfamilie": {
+    "gl_20_70": 0.320087,
+    "clu3": 1.089394,
+    "stark": 0.150166
+   }
+  },
+  "gewichtsvektor": {
+   "verfahren": [
+    "Z-W",
+    "11-W"
+   ],
+   "zaehlung": {
+    "eigen": [
+     0,
+     2,
+     4
+    ],
+    "fremd": [
+     0,
+     2,
+     10
+    ],
+    "n30": [
+     0,
+     2,
+     4
+    ],
+    "n120": [
+     0,
+     4,
+     2
+    ]
+   },
+   "median_delta_min_max": {
+    "eigen": [
+     0.068965,
+     0.471773
+    ],
+    "fremd": [
+     0.063906,
+     1.796695
+    ],
+    "n30": [
+     0.110635,
+     0.484128
+    ],
+    "n120": [
+     0.023806,
+     0.31029
+    ]
+   },
+   "fremd_median_je_trainingsfamilie": {
+    "gl_20_70": 1.051307,
+    "clu3": 0.639234,
+    "stark": 0.256295
+   }
+  },
+  "PR": {
+   "verfahren": [
+    "PR"
+   ],
+   "zaehlung": {
+    "eigen": [
+     0,
+     3,
+     0
+    ],
+    "fremd": [
+     0,
+     6,
+     0
+    ],
+    "n30": [
+     0,
+     3,
+     0
+    ],
+    "n120": [
+     0,
+     3,
+     0
+    ]
+   },
+   "median_delta_min_max": {
+    "eigen": [
+     0.0,
+     0.0
+    ],
+    "fremd": [
+     0.0,
+     0.0
+    ],
+    "n30": [
+     0.0,
+     0.0
+    ],
+    "n120": [
+     0.0,
+     0.0
+    ]
+   },
+   "fremd_median_je_trainingsfamilie": {
+    "gl_20_70": 0.0,
+    "clu3": 0.0,
+    "stark": 0.0
+   }
+  },
+  "PR2": {
+   "verfahren": [
+    "PR2"
+   ],
+   "zaehlung": {
+    "eigen": [
+     0,
+     3,
+     0
+    ],
+    "fremd": [
+     0,
+     6,
+     0
+    ],
+    "n30": [
+     0,
+     3,
+     0
+    ],
+    "n120": [
+     0,
+     3,
+     0
+    ]
+   },
+   "median_delta_min_max": {
+    "eigen": [
+     0.0,
+     0.092143
+    ],
+    "fremd": [
+     0.0,
+     0.328152
+    ],
+    "n30": [
+     0.0,
+     0.092657
+    ],
+    "n120": [
+     0.0,
+     0.0
+    ]
+   },
+   "fremd_median_je_trainingsfamilie": {
+    "gl_20_70": 0.040731,
+    "clu3": 0.315277,
+    "stark": 0.015013
+   }
+  }
+ }
+}
