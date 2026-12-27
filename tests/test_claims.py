@@ -122,7 +122,7 @@ def test_trainingsmenge():
         steht(f"{fam} {' / '.join(werte)}")
     assert tuple(V.de(F.menge("W", m)["q_test_q"][1], 3) for m in C.MENGEN) == ("1,346", "1,215", "1,041")
     assert F.menge("W", 80)["q_test_q"][1] > C.Q_HINTER
-    for fam in ("M", "W", "S"):                                # mehr Instanzen, weniger Overfitting (E liegt bei allen drei Mengen unter 0,02)
+    for fam in ("E", "M", "W", "S"):                           # mehr Instanzen, weniger Overfitting (E liegt bei allen drei Mengen unter 0,02)
         u = [F.menge(fam, m)["ueber_med"] for m in C.MENGEN]
         assert u[0] > u[1] > u[2]
     steht("das 1,346- / 1,215- / 1,041-Fache", "+0,369 / +0,170 / +0,048 (der Wert bei 20 Instanzen")
@@ -161,6 +161,11 @@ def test_packen_laenge():
     assert (V.de(lo, 2), V.de_pm(hi, 2), neg) == ("−0,11", "+0,09", 2)
     steht("mit 30 Gegenständen 0 / 9 / 6 (Median-Delta bis +0,39)", "mit 120 Gegenständen 0 / 15 / 0 (Median-Delta von −0,11 bis +0,09, in 2 Zellen negativ",
           "0 / 13 / 2", "15 mal gleich, Median −0,11 bis +0,09, in 2 von 15 Zellen negativ")
+
+
+def test_packen_eigene_familie_alle_verfahren():
+    assert len(C.PACK_METHODS) == 9 and F.zaehlung_packen(C.PACK_METHODS, "eigen") == (0, 21, 6)
+    steht("in den 27 Zellen aller neun Suchverfahren keines besser als Best Fit, in 21 gleich, in 6 schlechter")
 
 
 def test_scan_und_first_fit():
